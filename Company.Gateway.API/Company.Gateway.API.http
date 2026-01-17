@@ -1,0 +1,6 @@
+@Company.Gateway.API_HostAddress = http://localhost:5048
+
+GET {{Company.Gateway.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
